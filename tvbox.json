@@ -159,6 +159,17 @@
       "jar": "https://qist.wyfc.qzz.io/jar/spider.jar;md5;3869d9bafa3b567870dcd038b0ed336b"
     },
     {
+      "key": "jsdb",
+      "name": "金陵 • 影视",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/py/jsdb.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://qist.wyfc.qzz.io/jar/spider.jar;md5;3869d9bafa3b567870dcd038b0ed336b"
+    },
+    {
       "key": "热播影视",
       "name": "热播 • APP",
       "type": 3,
