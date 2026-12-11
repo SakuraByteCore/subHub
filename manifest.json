@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-10T22:51:00+00:00",
+  "built_at": "2026-12-11T15:11:41+00:00",
   "sources": [
     {
       "id": "qist",
@@ -8,12 +8,11 @@
       "priority": 10,
       "ok": true,
       "counts": {
-        "sites": 151,
-        "lives": 3,
+        "sites": 152,
+        "lives": 5,
         "parses": 8,
         "rules": 19,
         "doh": 5,
-        "hosts": 5,
         "flags": 61,
         "ads": 118
       }
@@ -37,8 +36,8 @@
     }
   ],
   "counts": {
-    "sites": 209,
-    "lives": 13,
+    "sites": 210,
+    "lives": 15,
     "parses": 46,
     "hosts": 5,
     "flags": 61,
